@@ -17,7 +17,7 @@ class ContactFormRequest extends FormRequest
     {
         return [
             'name' => ['required', 'string', 'max:90'],
-            'email' => ['required', 'email:rfc,strict,dns, spoof', 'max:255'],
+            'email' => ['required', 'email:rfc,strict,dns,spoof', 'max:255'],
             'message' => ['required', 'string', 'max:500']
         ];
     }

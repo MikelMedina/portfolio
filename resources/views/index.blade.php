@@ -33,6 +33,7 @@
     </header>
 
     <main class="mx-auto max-w-4xl px-4">
+
         {{-- Información Personal --}}
         <section class="my-8 sm:my-10 flex flex-col md:flex-row gap-6 md:gap-10"> 
             {{-- <picture class=" overflow-hidden rounded-full max-w-2xl md:max-w-xl">
@@ -380,10 +381,15 @@
             </div>
 
         </section>
-    <div class="mx-auto mt-12 w-full max-w-xl">
+    <div id="contacto" class="mx-auto mt-12 w-full max-w-xl">
+        @if (session('success'))
+            <p role="status" class="mb-4 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-emerald-200">
+                {{ session('success') }}
+            </p>
+        @endif
         <form
             class="rounded-2xl bg-gray-900 p-6 sm:p-8 ring-1 ring-inset ring-gray-700 shadow-lg"
-            action="{{ route('contact.store') }}"
+            action="{{ route('contact.store') . '#contacto' }}"
             method="POST"
             novalidate
         >
@@ -429,7 +435,7 @@
                     @enderror   
                 </div>
 
-                <div aria-hidden="true" class="absolute left-[1000000px]">
+                <div aria-hidden="true" class="absolute sr-only">
                     <label for="website" >website</label>
                     <input
                         id="website"
@@ -472,7 +478,7 @@
     </footer>
     
 
-    <script src="../js/app.js" ><script/>
+    <script src="/js/app.js" ></script>
 
 </body>
 </html>

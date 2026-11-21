@@ -16,6 +16,8 @@ return [
 
     'default' => env('MAIL_MAILER', 'log'),
 
+    'contact_recipient' => env('MAIL_TO_ADDRESS', 'mikel@example.com'),
+
     /*
     |--------------------------------------------------------------------------
     | Mailer Configurations
@@ -111,8 +113,8 @@ return [
     */
 
     'from' => [
-        'address' => env('MAIL_FROM_ADDRESS', 'hello@example.com'),
-        'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),
+        'address' => env('MAIL_FROM_ADDRESS', 'mikel@example.com'),
+        'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Mikel Medina')),
     ],
 
 ];
