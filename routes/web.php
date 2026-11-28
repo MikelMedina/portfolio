@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     
     return view('index');
-});
+})->name('home');
 
 Route::post('/contact', function(ContactFormRequest $request) {
     if($request->filled('website')) {
@@ -17,8 +17,7 @@ Route::post('/contact', function(ContactFormRequest $request) {
 
     $data = $request->validated();
 
-    Mail::to(config('mail.contact_recipient'), 'Mikel Medina')
-        ->send(new ContactFormMessage($data['name'], $data['email'], $data['message']));
+    Mail::send(new ContactFormMessage($data['name'], $data['email'], $data['message']));
 
     return back()->withFragment('contacto')->with('success', '¡Mensaje enviado! Te responderé lo antes posible.');
-})->name('contact.store');
+})->name('contact.store')->middleware('throttle:2'); 

@@ -35,7 +35,9 @@ class ContactFormMessage extends Mailable
             replyTo: [
                 new Address($this->email, $this->name)
             ],
-            subject: 'Portfolio:' . 'Mensaje de ' . $this->name 
+            to: config('mail.contact_recipient') ,
+            subject: 'Portfolio:' . 'Mensaje de ' . $this->name,
+            from: new Address(config('mail.from.address'), config('mail.from.name'))
         );
     }
 
