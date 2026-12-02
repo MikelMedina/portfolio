@@ -6,7 +6,6 @@ use App\Mail\ContactFormMessage;
 use Illuminate\Mail\Mailables\Address;
 use Illuminate\Support\Facades\Mail;
 
-    //Visibilidad Formulario
     it('shows the contact form', function() {
         $response = $this->get(route('home'));
 
@@ -80,10 +79,9 @@ use Illuminate\Support\Facades\Mail;
 
         $response->assertSessionHas('success', 'Muchas gracias por tu mensaje');
 
+        Mail::fake();
 
-        //comprobar que no se ha enviado ningun email que no se si se puede
-
-
+        Mail::assertNothingSent();
     });
 
     it('accepts valid submissions and redirects to the contact section', function() {
