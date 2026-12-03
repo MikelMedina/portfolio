@@ -108,7 +108,7 @@
 
                         PHP
                     </span>
-                </div>
+                </div>pi
                 <div>
                     <span class="flex gap-2 bg-gray-900 py-2 px-3 rounded-3xl text-red-500 font-bold ring-1 ring-inset ring-gray-700 [&_path]:fill-red-500">
                         <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128px" height="133px" viewBox="0 0 128 128" version="1.1" class=" size-6" aria-hidden="true">
@@ -158,7 +158,11 @@
             <h2 class="text-2xl sm:text-3xl">Proyectos Personales</h2>
 
             <div class="block md:flex-row-reverse md:flex bg-gray-900 p-4 sm:p-6 md:p-7 rounded-2xl ring-1 ring-inset ring-gray-700 gap-4 md:gap-8">
-                <img src="{{ asset('img/Proyectos/CashTrackr.png') }}" alt="Imagen proyecto CashTrackr " class="mb-4 object-contain md:max-w-xs md:mb-0">
+                <picture class="mb-4 block md:max-w-xs md:mb-0 md:self-center">
+                    <source srcset="{{ asset('build/img/Proyectos/CashTrackr.avif') }}" type="image/avif">
+                    <source srcset="{{ asset('build/img/Proyectos/CashTrackr.webp') }}" type="image/webp">
+                    <img src="{{ asset('img/Proyectos/CashTrackr.png') }}" alt="Imagen proyecto CashTrackr " class="block object-contain md:max-w-full" loading="lazy">
+                </picture>
                 <div class=" block">
                     <div class="flex gap-3">
                         <h3 class="text-xl sm:text-2xl mb-1 font-bold">CashTrackr</h3>
@@ -192,7 +196,11 @@
                 </div>
             </div>          
             <div class="block md:flex-row-reverse md:flex bg-gray-900 p-4 sm:p-6 md:p-7 rounded-2xl ring-1 ring-inset ring-gray-700 gap-4 md:gap-8">
-                <img src="{{ asset('img/Proyectos/FreshCoffee.png') }}" alt="Imagen proyecto FreshCoffee" class="mb-4 object-contain md:max-w-xs md:mb-0">
+                <picture class="mb-4 block md:max-w-xs md:mb-0 md:self-center">
+                    <source srcset="{{ asset('build/img/Proyectos/FreshCoffee.avif') }}" type="image/avif">
+                    <source srcset="{{ asset('build/img/Proyectos/FreshCoffee.webp') }}" type="image/webp">
+                    <img src="{{ asset('img/Proyectos/FreshCoffee.png') }}" alt="Imagen proyecto FreshCoffee" class="block object-contain md:max-w-full" loading="lazy">
+                </picture>
                 <div class=" block">
                     <div class="flex gap-3">
                         <h3 class="text-xl sm:text-2xl mb-1 font-bold">FreshCoffee</h3>
@@ -224,7 +232,11 @@
                 </div>
             </div>          
             <div class="block md:flex-row-reverse md:flex bg-gray-900 p-4 sm:p-6 md:p-7 rounded-2xl ring-1 ring-inset ring-gray-700 gap-4 md:gap-8">
-                <img src="{{ asset('img/Proyectos/DevWebCamp.png') }}" alt="Imagen proyecto DevWebCamp" class="mb-4 object-contain md:max-w-xs md:mb-0">
+                <picture class="mb-4 block md:max-w-xs md:mb-0 md:self-center">
+                    <source srcset="{{ asset('build/img/Proyectos/DevWebCamp.avif') }}" type="image/avif">
+                    <source srcset="{{ asset('build/img/Proyectos/DevWebCamp.webp') }}" type="image/webp">
+                    <img src="{{ asset('img/Proyectos/DevWebCamp.png') }}" alt="Imagen proyecto DevWebCamp" class="block object-contain md:max-w-full" loading="lazy">
+                </picture>
                 <div class=" block">
                     <div class="flex gap-3">
                         <h3 class="text-xl sm:text-2xl mb-1 font-bold">DevWebCamp</h3>
@@ -265,6 +277,7 @@
                     src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/udemy-light.svg"
                     alt="Logo de Udemy"
                     class="hidden md:flex md:size-15"
+                    loading="lazy"
                 >
                 <div class="flex flex-col md:flex-row items-start md:items-center w-full justify-between gap-4">
                     <div class="block">
@@ -290,6 +303,7 @@
                     src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/udemy-light.svg"
                     alt="Logo de Udemy"
                     class="hidden md:flex md:size-15"
+                    loading="lazy"
                 >
                 <div class="flex flex-col md:flex-row items-start md:items-center w-full justify-between gap-4">
                     <div class="block">
@@ -317,6 +331,7 @@
                     src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/udemy-light.svg"
                     alt="Logo de Udemy"
                     class="hidden md:flex md:size-15"
+                    loading="lazy"
                 >
                 <div class="flex flex-col md:flex-row items-start md:items-center w-full justify-between gap-4">
                     <div class="block">
