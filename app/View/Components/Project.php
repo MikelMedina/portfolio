@@ -25,6 +25,6 @@ class Project extends Component
      */
     public function render(): View|Closure|string
     {
-        return view('components.proyect');
+        return view('components.project');
     }
 }
