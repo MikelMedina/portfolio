@@ -158,128 +158,66 @@
 
             <h2 class="text-2xl sm:text-3xl">Proyectos Personales</h2>
 
-            <div class="block md:flex-row-reverse md:flex bg-gray-900 p-4 sm:p-6 md:p-7 rounded-2xl ring-1 ring-inset ring-gray-700 gap-4 md:gap-8">
-                <picture class="mb-4 block md:max-w-xs md:mb-0 md:self-center">
-                    <source srcset="{{ asset('build/img/Proyectos/CashTrackr.avif') }}" type="image/avif">
-                    <source srcset="{{ asset('build/img/Proyectos/CashTrackr.webp') }}" type="image/webp">
-                    <img src="{{ asset('img/Proyectos/CashTrackr.png') }}" alt="Imagen proyecto CashTrackr " class="block object-contain md:max-w-full" loading="lazy">
-                </picture>
-                <div class=" block">
-                    <div class="flex gap-3">
-                        <h3 class="text-xl sm:text-2xl mb-1 font-bold">CashTrackr</h3>
-                        <a href="https://github.com/MikelMedina/DEPLOY_cashtrackr_laravel" aria-label="Código de CashTrackr en GitHub" target="_blank" rel="noreferrer noopener">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-github size-6 relative mt-0.5" viewBox="0 0 16 16" aria-hidden="true">
-                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
-                            </svg>
-                        </a>
-                        <a href="https://cash-trackr.domcloud.dev" target="_blank" rel="noreferrer noopener">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-7">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                            </svg>
-                        </a>
+            <x-project name="CashTrackr" github-url="https://github.com/MikelMedina/DEPLOY_cashtrackr_laravel" deploy-url="https://cash-trackr.domcloud.dev">
+                <x-slot:description>
+                    SaaS de gestión de presupuestos con IA, desarrollado con Laravel como proyecto final del
+                    curso "Laravel 13: Desde los Fundamentos hasta crear un SaaS con IA". Permite crear, editar
+                    y administrar presupuestos, con autenticación de usuarios, validación de formularios,
+                    gráficas y una integración con IA para asistir en la gestión de los gastos en los presupuestos.
+                </x-slot:description>
 
-                    </div>
-                    <p class=" text-base leading-relaxed sm:text-lg">
-                        SaaS de gestión de presupuestos con IA, desarrollado con Laravel como proyecto final del
-                        curso "Laravel 13: Desde los Fundamentos hasta crear un SaaS con IA". Permite crear, editar
-                        y administrar presupuestos, con autenticación de usuarios, validación de formularios,
-                        gráficas y una integración con IA para asistir en la gestión de los gastos en los presupuestos.
-                    </p>
+                <x-slot:stack>
+                    <x-stack name="Laravel 13" />
+                    <x-stack name="PHP" />
+                    <x-stack name="MySQL" />
+                    <x-stack name="Pest" />
+                    <x-stack name="Eloquent ORM" />
+                    <x-stack name="React" />
+                    <x-stack name="Inertia" />
+                    <x-stack name="TypeScript" />
+                    <x-stack name="Tailwind" />
+                </x-slot:stack>
+            </x-project>
 
-                    <div class="mt-3">
-                        <p class="text-base sm:text-lg font-bold">Stack</p>
-                        <ul class="flex gap-x-2 gap-y-2 flex-wrap">
-                            <li class="rounded-full border px-3 py-1 text-sm">Laravel 13</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">PHP</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">MySQL</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">Pest</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">React</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">Inertia</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">TypeScript</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">Tailwind</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>          
-            <div class="block md:flex-row-reverse md:flex bg-gray-900 p-4 sm:p-6 md:p-7 rounded-2xl ring-1 ring-inset ring-gray-700 gap-4 md:gap-8">
-                <picture class="mb-4 block md:max-w-xs md:mb-0 md:self-center">
-                    <source srcset="{{ asset('build/img/Proyectos/FreshCoffee.avif') }}" type="image/avif">
-                    <source srcset="{{ asset('build/img/Proyectos/FreshCoffee.webp') }}" type="image/webp">
-                    <img src="{{ asset('img/Proyectos/FreshCoffee.png') }}" alt="Imagen proyecto FreshCoffee" class="block object-contain md:max-w-full" loading="lazy">
-                </picture>
-                <div class=" block">
-                    <div class="flex gap-3">
-                        <h3 class="text-xl sm:text-2xl mb-1 font-bold">FreshCoffee</h3>
-                        <a href="https://github.com/MikelMedina/laravel-quiosco" aria-label="Código de FreshCoffee en GitHub" target="_blank" rel="noreferrer noopener">
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-github size-6 relative mt-0.5" viewBox="0 0 16 16" aria-hidden="true">
-                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
-                            </svg>
-                            <a href="https://freshcoffee.domcloud.dev/" target="_blank" rel="noreferrer noopener">
-                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-7">
-                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
-                                </svg>
-                            </a>
+            <x-project name="FreshCoffee" github-url="https://github.com/MikelMedina/laravel-quiosco" deploy-url="https://freshcoffee.domcloud.dev/">
+                <x-slot:description>
+                    API REST para la gestión de pedidos de una cafetería, desarrollada con Laravel 10 y MySQL.
+                    Incluye autenticación con Sanctum, validación de peticiones, gestión de productos y pedidos
+                    mediante Eloquent, y respuestas JSON con manejo de errores. Se consume desde un frontend
+                    en React. Proyecto desarrollado a partir del curso: "Laravel 9 - Crea Aplicaciones y Sitios Web con PHP 8 y MVC".
+                </x-slot:description>
 
-                        </a>
+                <x-slot:stack>
+                    <x-stack name="PHP" />
+                    <x-stack name="MySQL" />
+                    <x-stack name="MVC" />
+                    <x-stack name="Eloquent ORM" />
+                    <x-stack name="JavaScript" />
+                    <x-stack name="Sanctum" />
 
-                    </div>
-                    <p class="text-base sm:text-lg leading-relaxed">
-                        API REST para la gestión de pedidos de una cafetería, desarrollada con Laravel 10 y MySQL.
-                        Incluye autenticación con Sanctum, validación de peticiones, gestión de productos y pedidos
-                        mediante Eloquent, y respuestas JSON con manejo de errores. Se consume desde un frontend
-                        en React. Proyecto desarrollado a partir del curso: "Laravel 9 - Crea Aplicaciones y Sitios Web con PHP 8 y MVC".
-                    </p>
+                </x-slot:stack>
+                
+            </x-project>
 
-                    <div class="mt-3">
-                        <p class="text-base sm:text-lg font-bold">Stack</p>
-                        <ul class="flex gap-x-2 gap-y-2 flex-wrap">
-                            <li class="rounded-full border px-3 py-1 text-sm">Laravel 10</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">PHP</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">MySQL</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">Sanctum</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">REST API</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">Tailwind</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>          
-            <div class="block md:flex-row-reverse md:flex bg-gray-900 p-4 sm:p-6 md:p-7 rounded-2xl ring-1 ring-inset ring-gray-700 gap-4 md:gap-8">
-                <picture class="mb-4 block md:max-w-xs md:mb-0 md:self-center">
-                    <source srcset="{{ asset('build/img/Proyectos/DevWebCamp.avif') }}" type="image/avif">
-                    <source srcset="{{ asset('build/img/Proyectos/DevWebCamp.webp') }}" type="image/webp">
-                    <img src="{{ asset('img/Proyectos/DevWebCamp.png') }}" alt="Imagen proyecto DevWebCamp" class="block object-contain md:max-w-full" loading="lazy">
-                </picture>
-                <div class=" block">
-                    <div class="flex gap-3">
-                        <h3 class="text-xl sm:text-2xl mb-1 font-bold">DevWebCamp</h3>
-                        <a href="https://github.com/MikelMedina/dev-web-camp" aria-label="Código de DevWebCamp en GitHub" target="_blank" rel="noreferrer noopener" >
-                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="bi bi-github size-6 relative mt-0.5" viewBox="0 0 16 16" aria-hidden="true">
-                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/>
-                            </svg>
-                        </a>
+            <x-project name="DevWebCamp" github-url="https://github.com/MikelMedina/dev-web-camp">
+                <x-slot:description>
+                    Plataforma web para una conferencia de desarrolladores, construida en PHP puro con MySQL.
+                    Incluye registro y autenticación de asistentes, pago con PayPal y reserva de charlas y talleres con control de disponibilidad. Los usuarios pueden elegir hasta cinco eventos repartidos en dos días, y todo el contenido se gestiona desde una base de datos.
+                    Proyecto desarrollado a partir de: "Desarrollo Web Completo con HTML5, CSS3, JS, AJAX, PHP y MySQL".
+                </x-slot:description>
 
-                    </div>
-                    <p class=" text-base leading-relaxed sm:text-lg">
-                        Plataforma web para una conferencia de desarrolladores, construida en PHP puro con MySQL.
-                        Incluye registro y autenticación de asistentes, pago con PayPal y reserva de charlas y talleres con control de disponibilidad. Los usuarios pueden elegir hasta cinco eventos repartidos en dos días, y todo el contenido se gestiona desde base de datos.
-                        Proyecto desarrollado a partir de: "Desarrollo Web Completo con HTML5, CSS3, JS, AJAX, PHP y MySQL".
-                    </p>
-
-                    <div class="mt-3">
-                        <p class="text-base sm:text-lg font-bold">Stack</p>
-                        <ul class="flex gap-x-2 gap-y-2 flex-wrap">
-                            <li class="rounded-full border px-3 py-1 text-sm">PHP</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">MySQL</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">MVC</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">API PayPal</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">JavaScript</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>          
+                <x-slot:stack>
+                    <x-stack name="PHP" />
+                    <x-stack name="MySQL" />
+                    <x-stack name="MVC" />
+                    <x-stack name="API PayPal" />
+                    <x-stack name="JavaScript" />
+                </x-slot:stack>
+            </x-project>
+      
         </section>
         
-        <hr class="my-10">
+        <hr class="my-10"> 
         {{-- Formación --}}
         <section class="mt-8 space-y-4" id="formacion">
             <h2 class="text-2xl sm:text-3xl">Formación</h2>
